@@ -1,0 +1,4 @@
+origin,airport,flights,on_time_pct,avg_dep_delay_min,cancel_rate_pct
+LGA,La Guardia,104662,76.9,10.3,3.01
+JFK,John F Kennedy Intl,111279,76.3,12.1,1.67
+EWR,Newark Liberty Intl,120835,73.7,15.1,2.68

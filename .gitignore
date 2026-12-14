@@ -1,0 +1,4 @@
+# The database is rebuilt from the CSVs by scripts/build_database.py
+data/flights.db
+__pycache__/
+.ipynb_checkpoints/

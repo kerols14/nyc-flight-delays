@@ -1,0 +1,12 @@
+airline,carrier,flights,on_time_pct,avg_arr_delay_min,cancel_rate_pct
+Virgin America,VX,5162,81.3,1.8,0.6
+US Airways Inc.,US,20536,81.2,2.1,3.23
+Delta Air Lines Inc.,DL,48110,81.0,1.6,0.73
+American Airlines Inc.,AA,32729,80.6,0.4,1.94
+United Air Lines Inc.,UA,58665,77.5,3.6,1.17
+Endeavor Air Inc.,9E,18460,74.4,7.4,5.66
+Southwest Airlines Co.,WN,12275,74.3,9.6,1.56
+JetBlue Airways,B6,54635,73.0,9.5,0.85
+Envoy Air,MQ,26397,72.1,10.8,4.67
+ExpressJet Airlines Inc.,EV,54173,67.9,15.8,5.2
+AirTran Airways Corporation,FL,3260,65.4,20.1,2.24

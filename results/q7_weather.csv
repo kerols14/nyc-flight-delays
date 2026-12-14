@@ -1,0 +1,5 @@
+condition,flights,avg_dep_delay_min,pct_dep_delayed_15plus,cancel_rate_pct
+1. Clear / dry,305327,11.1,20.8,1.93
+2. Precipitation,16755,31.0,39.7,7.24
+2b. Low visibility only,6891,23.1,30.0,6.09
+3. Precipitation + low visibility,6247,30.8,40.9,11.25

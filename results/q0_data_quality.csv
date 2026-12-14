@@ -1,0 +1,7 @@
+check_name,value
+Total flights,336776
+Cancelled (no departure time),8255
+Departed but missing arrival delay,1175
+Flights to airports missing from airports table,7602
+Flights with a tail number missing from planes table,50094
+Flights with no matching weather reading,1556
