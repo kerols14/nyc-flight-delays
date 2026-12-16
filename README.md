@@ -72,3 +72,5 @@ nyc-flight-delays/
 
 ## Skills demonstrated
 Relational database design · SQL (joins, aggregation, CTEs, window functions) · data quality checks · Python (pandas, matplotlib) · data visualization · turning analysis into business recommendations
+
+**Topics:** SQL · Python · pandas · data analysis
